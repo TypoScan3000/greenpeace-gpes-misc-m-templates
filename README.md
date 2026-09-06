@@ -2,7 +2,7 @@
 
 Greenpeace-themed **responsive** email templates for **quick** email **layouting**, **design** or development.
 
-## About this templates
+## About these templates
 + They use the [INK](http://zurb.com/ink/) framework, already **tested** with many mail clients
 + They use [Jekyll](http://jekyllrb.com/) and [Yaml](http://www.yaml.org/) to be **easier and quicker** to modify content
 + Jekyll **url-encodes** Twitter and other social networks links
@@ -13,11 +13,11 @@ Greenpeace-themed **responsive** email templates for **quick** email **layouting
 
 ## List of templates
 
-There's 3 templates, each with 3 variants. The variants render content for different purposes.
+There are 3 templates, each with 3 variants. The variants render content for different purposes.
 
-+ **Normal** templates render a web page to debug and to put on a server as a link. Users that click the link "Read on the web" will see this templates. Normal templates are **one**, **newsletter** and **sidebar**.
++ **Normal** templates render a web page to debug and to put on a server as a link. Users that click the link "Read on the web" will see these templates. Normal templates are **one**, **newsletter** and **sidebar**.
 + **Text** - Renders the text version of the mail with Engaging Networks link tracking. Text templates are **one-txt**, **newsletter-txt** and **sidebar-txt**.
-+ **Mail with tracking** - This are the templates to upload to Engaging Networks after linearizing the css with premailer. They generate Engaging Networks link tracking.  Mail templates are **one-mail**, **newsletter-mail** and **sidebar-mail**.
++ **Mail with tracking** - These are the templates to upload to Engaging Networks after linearizing the css with premailer. They generate Engaging Networks link tracking.  Mail templates are **one-mail**, **newsletter-mail** and **sidebar-mail**.
 
 ## Develop mails in Github.com or locally?
 
@@ -35,7 +35,7 @@ _Instead of Github you can use Bitbucket's free private repositories to collabor
 + **Privacy** - Emails and change history can't be read in the repository Github page
 + **Work offline** - layout emails without an Internet connection
 + Collaboration is not as easy as in Github
-+ Users have to use very easy command line tools (Installing this tools may not be as easy for some users)
++ Users have to use very easy command line tools (Installing these tools may not be as easy for some users)
 
 
 ## In-linearize CSS
@@ -50,7 +50,7 @@ If you need confidentiality in your email's content or your email development pr
 
 ### 1 - Jekyll
 
-For some users may be as simple as typing:
+For some users it may be as simple as typing:
 
 `gem install jekyll`
 
@@ -60,7 +60,7 @@ in the terminal/shell.
 
 ### 2 - Premailer
 
-For some users may be as simple as typing:
+For some users it may be as simple as typing:
 
 `gem install premailer`
 
@@ -74,7 +74,7 @@ It's also recommended, but not mandatory, that you [download and install git](ht
 
 ## Quick how to
 
-### Generate html with Jeyll
+### Generate html with Jekyll
 
 In your terminal or shell:
 
@@ -90,6 +90,6 @@ In your terminal or shell:
 
 ### Create A/B's
 
-It is recommended that you use **git** to create git branches with A/B tests and merge the wining variants. 
+It is recommended that you use **git** to create git branches with A/B tests and merge the winning variants. 
 
 Github has an easy to use git software both for Windows and Mac.
